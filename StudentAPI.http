@@ -1,0 +1,30 @@
+
+@StudentAPI_HostAddress = http://localhost:5000
+
+### Get all students
+GET {{StudentAPI_HostAddress}}/api/students
+Accept: application/json
+
+### Get student by ID
+GET {{StudentAPI_HostAddress}}/api/students/1
+Accept: application/json
+
+### Get nonexistent student
+GET {{StudentAPI_HostAddress}}/api/students/99
+Accept: application/json
+
+### Add new student
+POST {{StudentAPI_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+    "id": 4,
+    "name": "Divya",
+    "department": "Mechanical Engineering"
+}
+
+### Delete student
+DELETE {{StudentAPI_HostAddress}}/api/students/4
+
+### Delete nonexistent student
+DELETE {{StudentAPI_HostAddress}}/api/students/99
